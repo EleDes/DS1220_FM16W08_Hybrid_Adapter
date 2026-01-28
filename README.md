@@ -8,4 +8,4 @@ Downside: there are 2 pins sticking out when used as DS1220 (e.g. 3458A has enou
 
 <img src="Hybrid%20FM16W08%20to%20DS1220%20adapter%20-%20BOTTOM.png" width="200">
 
-<img src="Hybrid%20FM16W08%20to%20DS1220%20adapter%20-%203D.png" width="200">
+<img src="Hybrid%20FM16W08%20to%20DS1220%20adapter%20-%203D.png" height="200">
