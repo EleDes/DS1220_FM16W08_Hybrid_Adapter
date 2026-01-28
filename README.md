@@ -1,4 +1,4 @@
-# DS1220_FM16W08_Hybrid_Adapter
+# Hybrid adapter FRAM FM16W08 to DS1220
 
 The hybrid adapter can either be configured as DS1220 or FM16W08 with a jumper.
 
